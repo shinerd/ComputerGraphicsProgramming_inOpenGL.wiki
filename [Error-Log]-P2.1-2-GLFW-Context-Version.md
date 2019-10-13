@@ -1,8 +1,7 @@
 ```cpp
 if (glewInit() != GLEW_OK) {exit(EXIT_FAILURE);}
 ```
-이 코드에서 제목과 같은 에러가 나길래 브레이크포인트를 찍어봤더니
-window 값이 NULL로 반환되었다.
+이 코드에서 에러가 나길래 브레이크포인트를 찍어봤더니
 
 ```cpp
 glfwCreateWindow(600, 600, "Chapter2 - program1", nullptr, nullptr);
