@@ -8,7 +8,7 @@
 * Geometry Shader : per-primitive 프로세싱, 프로그래머가 위에서 그룹핑된 모든 삼각형의 세 정점에 접근할 수 있게 해줌, C++에서 버퍼를 통해 전송되는 모든 임의 모델 정점 액세스 권한 제공
 <br>
 
-*** What is the exact difference between tessellation shader and geometry shader?**
+* **What is the exact difference between tessellation shader and geometry shader?**
 <br>
 
 * raster : 2D 모니터 구성요소, 픽셀의 직사각형 배열
