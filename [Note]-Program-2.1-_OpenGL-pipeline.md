@@ -25,3 +25,19 @@
 * 오픈지엘은 칼라 버퍼와 깊이 버퍼 (z-buffer) 를 제공
 * fragment shader의 pixel color는 color buffer에 저장됨
 * HSR (z-buffer algorithm) : scene이 렌더되기 전에, 깊이 버퍼는 최대 깊이 값으로 채워짐 -> fragment shader에 의해 pixel color가 출력되면 뷰어로 부터의 거리 계산 -> 계산된 거리가 해당 픽셀의 깊이 버퍼에 저장된 거리보다 짧으면 픽셀 칼라가 color buffer의 color 대신함, 계산된 거리를 깊이 버퍼에 저장 -> 더 길면 픽셀 삭제 (숨겨진 표면이 삭제됨)
+* z-buffer algorithm :
+```
+Color[][]colorBuf = new Color [pixelRows][pixelCols];
+double[][]depthBuf = new double [pixelRows][pixesCols];
+for (each row and column)  // initialize color and depth buffers
+{   colorBuf[row][col] = backgroundColor;
+    depthBuf[row][col] = far away;
+}
+for (each shape)  // update buffers when new pixel is closer
+{   for (each pixel in the shape)
+    {   if (depth at pixel < depthBufvalue)
+        {   depthBuf[pixel.row][pixel.col] = depth at pixel;
+            colorBuf[pixel.row][pixel.col] = color at pixel;
+}   }   }
+return colorBuf;
+```
