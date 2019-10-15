@@ -1,6 +1,7 @@
 * checkOpenGLError : OpenGL error 발생 시 OpenGL error flag 확인
 * printShaderLog : GLSL 컴파일 실패 시 OpenGL 로그 내용 표시
 * printProgramLog : GLSL linking 실패 시 OpenGL 로그 내용 표시
+
 <br>
 
 * 'glDrawArray() 바로 뒤'처럼 런타임 OpenGL 호출 뒤에 checkOpenGLError 사용
