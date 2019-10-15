@@ -2,10 +2,12 @@
 * Tessellation stage는 프로그래머가 모델 전체에 모든 정점에 동시에 접근할 수 있게 해줌
 * Tessellation Shader
 * vertex processing -> primitive (triangle) processing
+* [Tessellation (computer graphics)](https://en.wikipedia.org/wiki/Tessellation_(computer_graphics))
 <br>
 
 * primitive assembly : geometry 단계에 오기 전에 파이프라인은 정점(vertex)들을 삼각형으로 그룹핑
 * Geometry Shader : per-primitive 프로세싱, 프로그래머가 위에서 그룹핑된 모든 삼각형의 세 정점에 접근할 수 있게 해줌, C++에서 버퍼를 통해 전송되는 모든 임의 모델 정점 액세스 권한 제공
+* [Geometric primitive](https://en.wikipedia.org/wiki/Geometric_primitive)
 <br>
 
 * **What is the exact difference between tessellation shader and geometry shader?**
