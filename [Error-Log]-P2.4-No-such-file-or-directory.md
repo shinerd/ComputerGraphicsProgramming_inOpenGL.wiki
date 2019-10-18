@@ -1,5 +1,5 @@
 ```cpp
-// *filePath == "vertShader.glsl"
+// filePath == "vertShader.glsl"
 string readShaderSource(const char *filePath) {
     string content = "";
     ifstream fileStream(filePath, ios::in);
