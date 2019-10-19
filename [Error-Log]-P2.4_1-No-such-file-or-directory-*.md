@@ -1,4 +1,7 @@
 ```cpp
+cerr << "Error: " << strerror(errno) << endl;
+```
+```cpp
 // filePath == "vertShader.glsl"
 string readShaderSource(const char *filePath) {
     string content = "";
