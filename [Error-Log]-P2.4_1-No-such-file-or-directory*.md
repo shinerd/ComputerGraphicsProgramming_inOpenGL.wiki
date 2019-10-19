@@ -22,3 +22,4 @@ while문이 무한루프에 빠짐
 
 xcode에서 상대적 directory 주소가 적용이 안됨
 일단 절대주소로 대입하니 작동
+[Working Directories and Build Locations](https://mmquant.net/working-directories-and-build-locations-with-xcode9-and-cpp/) -> 나중에 봐야지
