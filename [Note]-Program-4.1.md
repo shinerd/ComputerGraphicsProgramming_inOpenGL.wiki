@@ -5,4 +5,6 @@
 * 정점과 관련하여 색깔을 다르게 설정하는 방법 : vertex 쉐이더에서 **varying**color를 out으로 보냄 -> fragment 쉐이더에서 in으로 받아서 설정
 * vertex 쉐이더의 position이 coord와 비슷한 역할을 함
 
+<br>
+
 * 기억할 게 너무 많아서 책 참고!
