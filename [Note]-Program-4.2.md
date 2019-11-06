@@ -3,4 +3,5 @@
 
 <br>
 
-* **GLSL 함수는 호출되기 전에 정의 (main 밖에서)**
+* **GLSL 함수는 invocation 전에 정의 (main 밖에서)**
+* 쉐이더에서 v_matrix 계산 (t * r), m_matrix는 보내주지 않음 -> 책이 잘못됨
